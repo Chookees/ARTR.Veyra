@@ -8,11 +8,11 @@ namespace ARTR.Veyra.ArchitectureTests;
 public sealed class PackageLockAlignmentTests
 {
     [Fact]
-    public void MicrosoftOpenApi_RemainsPinnedAt_2_13_0()
+    public void MicrosoftOpenApi_RemainsPinnedAt_2_13_1()
     {
         var cpm = LoadCpmVersions();
         Assert.True(cpm.TryGetValue("Microsoft.OpenApi", out var version), "Microsoft.OpenApi missing from Directory.Packages.props.");
-        Assert.Equal("2.13.0", version);
+        Assert.Equal("2.13.1", version);
 
         foreach (var lockPath in EnumerateLockFiles())
         {
@@ -28,8 +28,8 @@ public sealed class PackageLockAlignmentTests
                     continue;
                 }
 
-                Assert.Equal("2.13.0", entry.Resolved);
-                Assert.Equal("2.13.0", ParseRequestedLowerBound(entry.Requested));
+                Assert.Equal("2.13.1", entry.Resolved);
+                Assert.Equal("2.13.1", ParseRequestedLowerBound(entry.Requested));
             }
         }
     }
