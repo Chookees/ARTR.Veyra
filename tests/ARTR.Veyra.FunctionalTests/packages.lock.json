@@ -33,9 +33,9 @@
       },
       "xunit.runner.visualstudio": {
         "type": "Direct",
-        "requested": "[3.1.5, )",
-        "resolved": "3.1.5",
-        "contentHash": "tKi7dSTwP4m5m9eXPM2Ime4Kn7xNf4x4zT9sdLO/G4hZVnQCRiMTWoSZqI/pYTVeI27oPPqHBKYI/DjJ9GsYgA=="
+        "requested": "[4.0.2, )",
+        "resolved": "4.0.2",
+        "contentHash": "zRaPcOvd5MTEJlYqRVf4J3zgr2yNL/QDUV13hNJAumjHOwEXvAnSBqSoWTkILdFXbWyQ+VJki7eTWoLJwv5AhQ=="
       },
       "xunit.v3": {
         "type": "Direct",
@@ -571,7 +571,7 @@
           "Microsoft.AspNetCore.Mvc.Testing": "[10.0.16, )",
           "Microsoft.NET.Test.Sdk": "[18.13.0, )",
           "coverlet.MTP": "[10.1.1, )",
-          "xunit.runner.visualstudio": "[3.1.5, )",
+          "xunit.runner.visualstudio": "[4.0.2, )",
           "xunit.v3": "[4.0.3, )"
         }
       },
